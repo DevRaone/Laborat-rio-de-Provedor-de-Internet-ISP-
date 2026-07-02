@@ -16,4 +16,4 @@ Simulação completa da estrutura de um provedor de internet, com configuração
 - Configuração de NAT e firewall com iptables
 - Simulação e resolução de problemas nas camadas TCP/IP (DHCP, DNS, NAT, roteamento, firewall)
 
-## 📂 Estrutura do repositório
+
